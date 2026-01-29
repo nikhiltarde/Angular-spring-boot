@@ -21,6 +21,7 @@ import { MatListModule } from '@angular/material/list';
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
+
 export class AppComponent {
   title = 'employee-management';
 }
